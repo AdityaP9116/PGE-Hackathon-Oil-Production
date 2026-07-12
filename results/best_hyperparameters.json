@@ -1,0 +1,15 @@
+{
+  "best_config": {
+    "n_estimators": 800,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "max_features": 0.6,
+    "max_depth": null,
+    "bootstrap": false
+  },
+  "best_rmse": 2591654.2578779967,
+  "best_rmse_millions": 2.591654257877997,
+  "best_r2": 0.8900733978267731,
+  "improvement_percent": 0.435871768037009,
+  "total_configs_tested": 432
+}
